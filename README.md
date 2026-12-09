@@ -2,7 +2,7 @@
 
 My name is Rhauani Fazul :coffee:
 
-- 🎓 Ph.D. candidate in Computer Science at the Federal University of Santa Catarina (UFSC), Brazil.
+- 🎓 Ph.D. in Computer Science from the Federal University of Santa Catarina (UFSC), Brazil.
 - 🎓 M.Sc. in Computer Science and B.Sc. in Information Systems from the Federal University of Santa Maria (UFSM), Brazil.
 - :office: Staff Software Engineer at Wellhub (formerly Gympass) 🏋‍♂️🌍
 - 📫 Get in touch: rwfazul@inf.ufsm.br
